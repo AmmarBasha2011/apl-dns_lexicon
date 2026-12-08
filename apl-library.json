@@ -1,0 +1,20 @@
+{
+  "name": "dns_lexicon",
+  "package": "dns-lexicon",
+  "version": "1.0.0",
+  "title": "مكتبة dns_lexicon — مكتبة lexicon للغة APL للغة APL",
+  "description": "مكتبة lexicon للغة APL. كلمات عربية للغة APL تلف حزمة lexicon.",
+  "entry": "dns_lexicon_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dns-lexicon"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dns_lexicon"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dns_lexicon"
+}
